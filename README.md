@@ -79,14 +79,14 @@ So the optimizer:
 
 **Requirements:** JDK 17+ (uses records).
 
-From the project root (`app/`):
+From the project root (`food-delivery/`):
 
 ```bash
 # Compile
-javac com/delivery/model/*.java com/delivery/strategy/*.java com/delivery/service/*.java com/delivery/Main.java
+javac com/delivery/Main.java
 
 # Run
-java -cp . com.delivery.Main
+java com.delivery.Main
 ```
 
 Expected output is the optimal delivery sequence (e.g. `R1 -> … -> C1 -> … -> DONE` or similar, depending on the sample data in `Main.java`).
@@ -111,7 +111,3 @@ The program prints the **optimal sequence** of location IDs (R1, R2, C1, C2 in s
 - **Configurable speed:** Pass average speed (e.g. 20 km/hr) as a parameter instead of a constant.
 
 ---
-
-## License
-
-Internal / interview project. Use as needed.
